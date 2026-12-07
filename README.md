@@ -1,6 +1,6 @@
 # ECG-Based-Cardiac-Arrhythmia-Detection-and-Classification
 <img width="5482" height="3877" alt="227_CC_page-0001" src="https://github.com/user-attachments/assets/eec6af1c-10f6-4f42-9f91-195fe6af0f11" />
-** hi **
+**hi**
 
 An image-based deep learning pipeline for **multi-label cardiac arrhythmia classification** from 12-lead ECG signals, built on the **CPSC2018** database. Raw ECG signals are denoised, normalized, converted into standardized 2D grayscale clinical-layout images, and classified using a **DenseNet201**-based convolutional neural network. Model predictions are made interpretable through **Grad-CAM** visualizations, and the system is deployed as a full-stack web application for ECG upload, digitization, and diagnosis.
  
